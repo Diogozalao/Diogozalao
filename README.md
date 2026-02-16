@@ -1,4 +1,4 @@
-## Hi there 👋
+## From now on it's just work
 
 <!--
 **Diogozalao/Diogozalao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
